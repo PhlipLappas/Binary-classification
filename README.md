@@ -1,5 +1,5 @@
 # Binary-classification
-a binary classification system to indentify the emotions movie reviews contain!
+A binary classification system to indentify the emotions movie reviews contain!
 This project is a binary sentiment classification project.
 Its goal is to determine whether a movie review expresses a positive or negative sentiment.
 
